@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\laz-4.6\fpc\bin\x86_64-win64\fpc.exe" Date="1550496003"/>
+  <Params Value="-MObjFPC -Scaghi -CirotR -O1 -gw3 -gl -gh -gt -WG -l -vewnhibq -vm6058 -FiC:\Users\mail\Documents\Projects\Lazarus\VKBot\tests\lib\x86_64-win64 -FuC:\Users\mail\Documents\Projects\Lazarus\VKBot\tests\ -FuC:\Users\mail\Documents\Projects\Lazarus\VKBot\src -FuC:\laz-4.6\lazarus\components\fpcunit\lib\x86_64-win64\win32 -FuC:\laz-4.6\lazarus\components\synedit\units\x86_64-win64\win32 -FuC:\laz-4.6\lazarus\lcl\units\x86_64-win64\win32 -FuC:\laz-4.6\lazarus\lcl\units\x86_64-win64 -FuC:\laz-4.6\lazarus\components\lazedit\lib\x86_64-win64 -FuC:\laz-4.6\lazarus\components\freetype\lib\x86_64-win64 -FuC:\laz-4.6\lazarus\components\lazutils\lib\x86_64-win64 -FuC:\laz-4.6\lazarus\packager\units\x86_64-win64 -FUC:\Users\mail\Documents\Projects\Lazarus\VKBot\tests\lib\x86_64-win64\ -FEC:\Users\mail\Documents\Projects\Lazarus\VKBot\tests\ -oC:\Users\mail\Documents\Projects\Lazarus\VKBot\tests\gui_test.exe -dLCL -dLCLwin32 gui_test.lpr"/>
+</CONFIG>

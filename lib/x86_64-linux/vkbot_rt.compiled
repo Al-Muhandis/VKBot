@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Lazarus Version="4.6"/>
+  <Compiler Value="C:\laz-4.6\fpc\bin\x86_64-win64\fpc.exe" Date="1550496003"/>
+  <Params Value="-Tlinux -MObjFPC -Scghi -Cg -O1 -g -gl -l -vewnhibq -vm6058 -FuC:\Users\mail\Documents\Projects\Lazarus\VKBot\ -FuC:\Users\mail\Documents\Projects\Lazarus\VKBot\src -FuC:\laz-4.6\lazarus\packager\units\x86_64-linux -FUC:\Users\mail\Documents\Projects\Lazarus\VKBot\lib\x86_64-linux\ vkbot_rt.pas"/>
+</CONFIG>

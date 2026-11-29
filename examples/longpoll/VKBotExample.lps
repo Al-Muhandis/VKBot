@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Debug"/>
+    <Units>
+      <Unit>
+        <Filename Value="VKBotExample.pas"/>
+        <IsPartOfProject Value="True"/>
+        <TopLine Value="110"/>
+        <CursorPos X="22" Y="120"/>
+        <UsageCount Value="40"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\src\vktypes.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="VKTypes"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="20"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\src\vkbotframework.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="VKBotFramework"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="480"/>
+        <CursorPos Y="490"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\src\vkbotframework.pas"/>
+        <UnitName Value="VKBotFramework"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="18" Y="12"/>
+        <UsageCount Value="40"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\src\vktypes.pas"/>
+        <UnitName Value="VKTypes"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos Y="2"/>
+        <UsageCount Value="22"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\src\vkbotloggertypes.pas"/>
+        <UnitName Value="VKBotLoggerTypes"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="21"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\src\vkbotlogger.pas"/>
+        <UnitName Value="VKBotLogger"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="4"/>
+        <CursorPos X="3" Y="16"/>
+        <UsageCount Value="21"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\fpcsrc\packages\fcl-web\src\base\fphttpclient.pp"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="1465"/>
+        <CursorPos X="3" Y="1473"/>
+        <UsageCount Value="8"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\fpcsrc\rtl\objpas\classes\classesh.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="2117"/>
+        <CursorPos X="14" Y="2121"/>
+        <UsageCount Value="9"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\fpcsrc\packages\fcl-base\src\eventlog.pp"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="9"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\fpcsrc\rtl\inc\objpash.inc"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="8" Y="259"/>
+        <UsageCount Value="9"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\fpcsrc\rtl\objpas\sysutils\osutilsh.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="48"/>
+        <CursorPos X="51" Y="62"/>
+        <UsageCount Value="9"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\fpcsrc\packages\fcl-stl\src\ghashmap.pp"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="83"/>
+        <CursorPos X="13" Y="68"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\fpcsrc\packages\fcl-stl\src\gvector.pp"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="55"/>
+        <CursorPos X="11" Y="23"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="8">
+      <Position>
+        <Filename Value="VKBotExample.pas"/>
+        <Caret Line="98" Column="31" TopLine="84"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotExample.pas"/>
+        <Caret Line="127" Column="17" TopLine="113"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotExample.pas"/>
+        <Caret Line="127" Column="31" TopLine="111"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotExample.pas"/>
+        <Caret Line="37" Column="42" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotExample.pas"/>
+        <Caret Line="120" Column="51" TopLine="106"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotExample.pas"/>
+        <Caret Line="127" Column="60" TopLine="111"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotExample.pas"/>
+        <Caret Line="120" Column="22" TopLine="110"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\src\vkbotframework.pas"/>
+        <Caret Line="490" Column="74" TopLine="519"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\src\vkbotframework.pas"/>
+        <Caret Line="489" Column="60" TopLine="478"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\src\vkbotframework.pas"/>
+        <Caret Line="81" Column="5" TopLine="69"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\src\vkbotframework.pas"/>
+        <Caret Line="67" Column="3" TopLine="55"/>
+      </Position>
+      <Position>
+        <Filename Value="..\..\src\vkbotframework.pas"/>
+        <Caret Line="56" Column="11" TopLine="55"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+  <Debugging>
+    <Watches>
+      <Item>
+        <Expression Value="fToken"/>
+      </Item>
+      <Item>
+        <Expression Value="i"/>
+      </Item>
+      <Item>
+        <Expression Value="TJSONObject(aJSON)"/>
+      </Item>
+      <Item>
+        <Expression Value="aURL"/>
+      </Item>
+      <Item>
+        <Expression Value="aResponse"/>
+      </Item>
+      <Item>
+        <Expression Value="fTS"/>
+      </Item>
+      <Item>
+        <Expression Value="aText"/>
+      </Item>
+      <Item>
+        <Expression Value="aCommand"/>
+      </Item>
+    </Watches>
+  </Debugging>
+</CONFIG>

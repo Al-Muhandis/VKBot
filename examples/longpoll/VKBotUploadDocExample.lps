@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Debug"/>
+    <Units>
+      <Unit>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <TopLine Value="120"/>
+        <CursorPos Y="122"/>
+        <UsageCount Value="29"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\src\vkbotframework.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="VKBotFramework"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="840"/>
+        <CursorPos Y="860"/>
+        <UsageCount Value="29"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\src\vktypes.pas"/>
+        <UnitName Value="VKTypes"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="3"/>
+        <CursorPos X="3" Y="14"/>
+        <UsageCount Value="11"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="113" TopLine="102"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="115" TopLine="102"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="116" TopLine="102"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="112" TopLine="102"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="117" Column="58" TopLine="102"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="124" Column="64" TopLine="104"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="125" TopLine="105"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="127" Column="55" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="130" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="131" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="132" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="129" TopLine="120"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="110" Column="98" TopLine="105"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="129" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="130" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="131" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="132" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="129" Column="55" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="57" Column="51" TopLine="45"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="109" TopLine="97"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="127" TopLine="115"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="128" TopLine="115"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="129" TopLine="115"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="130" TopLine="115"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="128" TopLine="115"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="134" TopLine="115"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="137" TopLine="117"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="140" TopLine="120"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="106" TopLine="94"/>
+      </Position>
+      <Position>
+        <Filename Value="VKBotUploadDocExample.pas"/>
+        <Caret Line="109" Column="62" TopLine="97"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode="default">
+        <Mode Name="default">
+          <local>
+            <CommandLineParams Value="2856025 VKBotUploadDocExample.lpi"/>
+          </local>
+        </Mode>
+      </Modes>
+    </RunParams>
+    <HistoryLists>
+      <List Name="LaunchingApplication" Type="File" Count="1">
+        <Item1 Value="C:\WINDOWS\system32\cmd.exe /C ${TargetCmdLine}"/>
+      </List>
+      <List Name="CommandLineParameters" Count="1">
+        <Item1 Value="2856025 VKBotUploadDocExample.lpi"/>
+      </List>
+    </HistoryLists>
+  </ProjectSession>
+  <Debugging>
+    <Watches>
+      <Item>
+        <Expression Value="TargetPeerID"/>
+      </Item>
+      <Item>
+        <Expression Value="Attachment"/>
+      </Item>
+      <Item>
+        <Expression Value="DocsSaveResponse"/>
+      </Item>
+      <Item>
+        <Expression Value="UploadServerResponse"/>
+      </Item>
+      <Item>
+        <Expression Value="aResponse"/>
+      </Item>
+      <Item>
+        <Expression Value="aMessage"/>
+      </Item>
+      <Item>
+        <Expression Value="FilePath"/>
+      </Item>
+      <Item>
+        <Expression Value="UploadedFileToken"/>
+      </Item>
+    </Watches>
+  </Debugging>
+</CONFIG>

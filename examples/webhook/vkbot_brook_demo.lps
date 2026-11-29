@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <IsVisibleTab Value="True"/>
+        <CursorPos X="3" Y="10"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\src\vktypes.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="VKTypes"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="72"/>
+        <CursorPos X="3" Y="84"/>
+        <UsageCount Value="20"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\ccr\brookfreepascal\core\brookaction.pas"/>
+        <UnitName Value="BrookAction"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="20"/>
+        <CursorPos X="3" Y="34"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\laz-4.6\ccr\brookfreepascal\core\brookutils.pas"/>
+        <UnitName Value="BrookUtils"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="20"/>
+        <CursorPos X="3" Y="31"/>
+        <UsageCount Value="10"/>
+      </Unit>
+      <Unit>
+        <Filename Value="vkcallbackaction.pas"/>
+        <UnitName Value="VKCallbackAction"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="10"/>
+        <UsageCount Value="10"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="28">
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="37" Column="46" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="38" Column="46" TopLine="26"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="43" Column="43" TopLine="30"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="25" Column="25" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="46" Column="42" TopLine="33"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="16" Column="15" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="28" Column="3" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="16" Column="11" TopLine="13"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="46" Column="52" TopLine="30"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="44" Column="56" TopLine="33"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="16" Column="5" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="46" Column="43" TopLine="33"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="23" Column="18" TopLine="14"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="34" Column="9" TopLine="20"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="23" Column="15" TopLine="20"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="54" Column="39" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="53" Column="18" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="62" Column="43" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="14" Column="3" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="62" Column="25" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="62" Column="23" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="14" Column="3" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="7" Column="61" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="27" Column="7" TopLine="15"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="28" Column="11" TopLine="15"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="32" Column="42" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="23" Column="40" TopLine="11"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="41" Column="15" TopLine="29"/>
+      </Position>
+      <Position>
+        <Filename Value="vkbot_brook_demo.pas"/>
+        <Caret Line="42" Column="15" TopLine="29"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

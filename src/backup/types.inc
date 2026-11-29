@@ -1,0 +1,3 @@
+  TVKBot = class;
+  TVKMessage = class;
+

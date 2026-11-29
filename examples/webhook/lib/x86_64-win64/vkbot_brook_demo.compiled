@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\laz-4.6\fpc\bin\x86_64-win64\fpc.exe" Date="1550496003"/>
+  <Params Value="-MObjFPC -Scghi -O1 -gw3 -gl -l -vewnhibq -vm6058 -FuC:\Users\mail\Documents\Projects\Lazarus\VKBot\examples\webhook\ -FuC:\Users\mail\Documents\Projects\Lazarus\VKBot\src -FuC:\laz-4.6\ccr\brookfreepascal\packages\lib\x86_64-win64 -FUC:\Users\mail\Documents\Projects\Lazarus\VKBot\examples\webhook\lib\x86_64-win64\ -FEC:\Users\mail\Documents\Projects\Lazarus\VKBot\examples\webhook\ -oC:\Users\mail\Documents\Projects\Lazarus\VKBot\examples\webhook\vkbot_brook_demo.exe vkbot_brook_demo.pas"/>
+</CONFIG>
